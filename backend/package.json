@@ -1,0 +1,21 @@
+{
+  "name": "@agora/backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AGORA Investment Platform - Supabase Backend",
+  "scripts": {
+    "dev": "echo 'Backend development server - run supabase start'",
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "setup": "echo 'Backend workspace setup complete'",
+    "supabase:start": "npx supabase start",
+    "supabase:stop": "npx supabase stop",
+    "supabase:status": "npx supabase status",
+    "supabase:reset": "npx supabase db reset"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@agora/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AGORA Investment Platform - Shared Types and Utilities",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "setup": "echo 'Shared workspace setup complete'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

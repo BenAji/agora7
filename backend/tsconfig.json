@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "outDir": "./dist",
+    "rootDir": ".",
+    "noEmit": false,
+    "jsx": "preserve",
+    "types": ["node"]
+  },
+  "include": ["**/*", "../shared/**/*"],
+  "exclude": ["node_modules", "dist", "supabase"]
+}

@@ -1,0 +1,115 @@
+# AGORA Investment Platform Cursor AI Rules
+
+## General Guidelines
+- Always use TypeScript with strict mode enabled
+- Follow functional programming patterns where possible
+- Use descriptive variable and function names
+- Include JSDoc comments for all public functions
+- Prefer const over let, avoid var
+- Use async/await instead of promises
+- Implement proper error handling with try/catch
+
+## File Naming Conventions
+- React components: PascalCase (e.g., EventCalendar.tsx)
+- Utilities and hooks: camelCase (e.g., useAuth.ts)
+- Types and interfaces: PascalCase with descriptive names
+- API files: kebab-case (e.g., event-management.ts)
+- Constants: UPPER_SNAKE_CASE
+- Directories: kebab-case
+
+## React Specific
+- Use functional components with hooks
+- Implement proper TypeScript interfaces for props
+- Use React.memo for performance optimization when needed
+- Follow React Query patterns for data fetching
+- Use custom hooks for shared logic
+- Prefer composition over inheritance
+- Use proper event handler naming (onXxx, handleXxx)
+
+## Backend Specific
+- Use async/await instead of promises
+- Implement proper error handling with try/catch
+- Follow RESTful API conventions
+- Include input validation for all endpoints
+- Use proper HTTP status codes
+- Implement proper logging
+- Follow Supabase best practices for database operations
+
+## Office.js Specific
+- Always check Office.context availability
+- Use proper error handling for Office API calls
+- Follow Office add-in security best practices
+- Include cross-platform compatibility considerations
+- Use Office UI Fabric React components when available
+- Handle offline scenarios gracefully
+
+## Supabase Specific
+- Use Row Level Security (RLS) policies
+- Implement proper database functions
+- Use proper error handling for database operations
+- Follow migration best practices
+- Use proper indexing strategies
+- Implement audit logging where necessary
+
+## TypeScript Best Practices
+- Use strict TypeScript configuration
+- Define interfaces for all data structures
+- Use union types for controlled values
+- Implement proper generics for reusable components
+- Use proper type guards for runtime checks
+- Avoid 'any' type usage
+
+## Testing Guidelines
+- Write unit tests for all business logic
+- Use descriptive test names
+- Follow AAA pattern (Arrange, Act, Assert)
+- Mock external dependencies
+- Test error scenarios
+- Maintain high test coverage
+
+## Code Organization
+- Group related files in directories
+- Use index files for clean imports
+- Separate concerns properly
+- Keep components focused and single-purpose
+- Use shared types and constants
+- Implement proper dependency injection
+
+## Performance Guidelines
+- Use React.memo and useMemo appropriately
+- Implement proper lazy loading
+- Optimize database queries
+- Use proper caching strategies
+- Minimize bundle size
+- Implement proper error boundaries
+
+## Security Guidelines
+- Validate all user inputs
+- Use proper authentication and authorization
+- Implement CSRF protection
+- Follow OWASP security guidelines
+- Use environment variables for sensitive data
+- Implement proper session management
+
+## Documentation Standards
+- Include JSDoc for all public APIs
+- Document complex business logic
+- Maintain up-to-date README files
+- Document deployment procedures
+- Include examples in documentation
+- Use clear and concise language
+
+## Git Commit Guidelines
+- Use conventional commit messages
+- Include descriptive commit bodies
+- Reference issue numbers when applicable
+- Make atomic commits
+- Use proper branch naming conventions
+
+## Code Review Guidelines
+- Focus on business logic correctness
+- Check for security vulnerabilities
+- Ensure proper error handling
+- Verify test coverage
+- Check for performance implications
+- Ensure code readability and maintainability
